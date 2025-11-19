@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="favicon.png">
+    <title>WeatherNow</title>
+    <link rel="stylesheet" href="style.css">
+   
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    <header>
+        <i class="fas fa-feather" style="color: #007bff; font-size: 2rem; padding: 4px;" ></i>
+        <h1>WeatherNow</h1>
+       <div class="search-box">
+        <i class="fas fa-search"></i>
+        <input type="search" placeholder="Search city..." id="cityInput">
+    </div>
+    </header>
+
+   <p class="tagline">🌍 Built for Global Hackathons — Real-Time Climate & Weather Intelligence Dashboard</p>
+
+
+    <main>
+        <section id="weather-card">
+            <h2 id="city">Enter a city to fetch weather details</h2>
+            <p id="error-message" class="error"></p>
+            <div id="weather-container">
+              <p id="temperature" class="weather-features">Temperature: °C</p>
+              <p id="humidity" class="weather-features">Humidity: %</p>
+              <p id="wind-speed" class="weather-features">Wind Speed: m/s</p>
+              <p id="pressure" class="weather-features">Pressure: hpa</p>
+              <p id="despDisplay"></p>
+              <p id="emoji"></p>
+              <p id="climate-message"></p>
+              <p id="weather-impact"></p>
+              </div>
+        </section>
+       
+
+        <h3 id="h3" style="display: none;">Daily</h3>
+        <div class="day-container">
+        <div id="day1" class="days"></div>
+        <div id="day2" class="days"></div>
+        <div id="day3" class="days"></div>
+        <div id="day4" class="days"></div>
+        <div id="day5" class="days"></div>
+        </div>
+     
+
+    </main>
+
+    <footer>
+  <p>🌦 <strong> WeatherNow </strong> — Real-Time Weather & Climate Dashboard</p>
+  <p>Built for Global Hackathons | Powered by OpenWeather API | © 2025</p>
+</footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
